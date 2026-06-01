@@ -1,0 +1,302 @@
+[
+    {
+        "doctype": "Salary Structure",
+        "name": "Junior Software Engineer",
+        "salary_structure": "Junior Software Engineer",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 2500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1000},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 500},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 300},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 200}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 300},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Software Engineer",
+        "salary_structure": "Software Engineer",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 4000},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1600},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 800},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 500},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 300}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 480},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Senior Software Engineer",
+        "salary_structure": "Senior Software Engineer",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 6500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 2600},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1300},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 700},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 500}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 780},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Tech Lead",
+        "salary_structure": "Tech Lead",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 8500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 3400},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1700},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 800},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 600}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 1020},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Engineering Manager",
+        "salary_structure": "Engineering Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 12000},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 4800},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 2400},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 1000},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 800}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 1440},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Sales Executive",
+        "salary_structure": "Sales Executive",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 2800},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1100},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 600},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 400},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 250}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 340},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Sales Manager",
+        "salary_structure": "Sales Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 7500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 3000},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1500},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 700},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 500}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 900},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Finance Executive",
+        "salary_structure": "Finance Executive",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 3200},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1300},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 650},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 350},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 250}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 380},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Finance Manager",
+        "salary_structure": "Finance Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 8000},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 3200},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1600},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 750},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 500}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 960},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "HR Executive",
+        "salary_structure": "HR Executive",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 2800},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1100},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 600},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 350},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 250}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 340},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "HR Manager",
+        "salary_structure": "HR Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 7000},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 2800},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1400},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 600},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 450}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 840},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Operations Executive",
+        "salary_structure": "Operations Executive",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 2800},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1100},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 600},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 350},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 250}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 340},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Operations Manager",
+        "salary_structure": "Operations Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 6500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 2600},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1300},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 600},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 450}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 780},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Business Development Executive",
+        "salary_structure": "Business Development Executive",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 3200},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 1300},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 650},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 400},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 300}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 380},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    },
+    {
+        "doctype": "Salary Structure",
+        "name": "Business Development Manager",
+        "salary_structure": "Business Development Manager",
+        "company": "__DEMO_COMPANY__",
+        "currency": "USD",
+        "payroll_frequency": "Monthly",
+        "is_active": "Yes",
+        "earnings": [
+            {"doctype": "Salary Detail", "salary_component": "Basic", "amount": 7500},
+            {"doctype": "Salary Detail", "salary_component": "House Rent Allowance", "amount": 3000},
+            {"doctype": "Salary Detail", "salary_component": "Special Allowance", "amount": 1500},
+            {"doctype": "Salary Detail", "salary_component": "Conveyance Allowance", "amount": 700},
+            {"doctype": "Salary Detail", "salary_component": "Medical Allowance", "amount": 500}
+        ],
+        "deductions": [
+            {"doctype": "Salary Detail", "salary_component": "Provident Fund", "amount": 900},
+            {"doctype": "Salary Detail", "salary_component": "Professional Tax", "amount": 50}
+        ]
+    }
+]

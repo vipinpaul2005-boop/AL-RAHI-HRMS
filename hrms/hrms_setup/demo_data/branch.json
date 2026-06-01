@@ -1,0 +1,14 @@
+[
+    {
+        "doctype": "Branch",
+        "branch": "Mumbai HQ"
+    },
+    {
+        "doctype": "Branch",
+        "branch": "New York Office"
+    },
+    {
+        "doctype": "Branch",
+        "branch": "Dubai Branch"
+    }
+]
